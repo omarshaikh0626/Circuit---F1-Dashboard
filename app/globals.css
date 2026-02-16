@@ -1,0 +1,32 @@
+/* Tailwind CSS base styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles for the Circuit F1 app */
+@layer base {
+  body {
+    @apply bg-pure-white text-deep-black;
+  }
+  
+  /* F1-style headings: bold, italic, tight tracking */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-black italic tracking-tighter;
+  }
+}
+
+@layer components {
+  /* Reusable button styles */
+  .btn-primary {
+    @apply bg-racing-red text-pure-white px-6 py-3 font-bold uppercase tracking-wide hover:bg-red-700 transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-deep-black text-pure-white px-6 py-3 font-bold uppercase tracking-wide hover:bg-gray-800 transition-colors duration-200;
+  }
+  
+  /* Card component for race details, news, etc. */
+  .card {
+    @apply bg-white border border-gray-200 rounded-lg shadow-sm hover:shadow-md transition-shadow duration-200;
+  }
+}
